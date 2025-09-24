@@ -1,0 +1,1 @@
+user dashboard<?php /**PATH C:\xampp\htdocs\testproject\resources\views/dashboard.blade.php ENDPATH**/ ?>
